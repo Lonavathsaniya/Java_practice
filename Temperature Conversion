@@ -1,0 +1,8 @@
+class Main{
+    public static void main(String args[]){
+        int  cel =25;
+        double far=(teminc*(9.0/5))+32;
+        System.out.println(far);
+
+    }
+}
