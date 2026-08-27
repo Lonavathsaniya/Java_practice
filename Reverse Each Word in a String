@@ -1,0 +1,26 @@
+class Main{
+    public static void main(String args[]){
+        String name="hello java world";
+        String word="";
+        String reverse="";
+        for(int i=0;i<name.length();i++){
+          char ch=name.charAt(i);
+          if(ch!=' '){
+            word=word+ch;
+          }
+          if(ch ==' '){
+            for(int j=word.length()-1;j>=0;j--){
+              char c=word.charAt(j);
+              System.out.print(c);
+            }
+            System.out.println();
+            word="";
+          }
+        }
+        for(int j=word.length()-1;j>=0;j--){
+              char c=word.charAt(j);
+              System.out.print(c);
+            }
+            System.out.println();
+    }
+}
