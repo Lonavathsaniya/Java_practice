@@ -1,0 +1,47 @@
+class Node{
+  int data;
+  Node next;
+  Node(int data){
+    this.data=data;
+    this.next=null;
+  }
+}
+class Main{
+  public static void main(String[] args){
+    Node n1=new Node(10);
+    Node n2=new Node(30);
+    Node n3=new Node(50);
+    n1.next=n2;
+    n2.next=n3;
+    Node m1=new Node(20);
+    Node m2=new Node(40);
+    Node m3=new Node(60);
+    m1.next=m2;
+    m2.next=m3;
+    Node h1=n1;
+    Node h2=m1;
+    Node dumy=new Node(0);
+    Node temp=dumy;
+    while(h1!=null && h2!=null){
+      if(h1.data<h2.data){
+        temp.next=h1;
+        h1=h1.next;
+      }else{
+        temp.next=h2;
+        h2=h2.next;
+      }
+      temp=temp.next;
+    }
+    if(h1!=null){
+      temp.next=h1;
+    }else{
+      temp.next=h2;
+    }
+    Node head=dumy.next;
+    temp=head;
+    while(temp!=null){
+      System.out.print(temp.data+" ");
+      temp=temp.next;
+    }
+  }
+}
